@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Client Logo Marquee</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial;
+        background: #ffffff;
+      }
+
+      /* Section */
+
+      .client-section {
+        padding: 8px 0;
+        background: #f7f7f7;
+        overflow: hidden;
+      }
+
+      /* Marquee */
+
+      .logo-marquee {
+        display: flex;
+        gap: 15px;
+        width: max-content;
+        animation: scroll 18s linear infinite;
+      }
+
+      /* Logo cards */
+
+      .logo {
+        flex: 0 0 auto;
+        width: 120px;
+        height: 50px;
+        background: #fff;
+        border-radius: 6px;
+        border: 1px solid #e5e5e5;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        transition: all 0.35s ease;
+        cursor: pointer;
+      }
+
+      /* Hover effect */
+
+      .logo:hover {
+        transform: translateY(-6px) scale(1.05);
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+        border-color: #d0d0d0;
+      }
+
+      /* Logo image */
+
+      .logo img {
+        max-height: 28px;
+        max-width: 90px;
+        object-fit: contain;
+        transition: transform 0.35s ease;
+      }
+
+      .logo:hover img {
+        transform: scale(1.1);
+      }
+
+      /* Animation */
+
+      @keyframes scroll {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      /* Mobile */
+
+      @media (max-width: 768px) {
+        .logo {
+          width: 90px;
+          height: 40px;
+        }
+
+        .logo img {
+          max-height: 22px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <section class="client-section">
+      <div class="logo-marquee">
+        <!-- FIRST SET -->
+
+        <div class="logo">
+          <img
+            src="https://globerealty.in/wp-content/uploads/2022/08/Globe-Realty-Logo.png"
+          />
+        </div>
+
+        <div class="logo">
+          <img src="https://www.cluvio.app/logo_horizontal.png" />
+        </div>
+
+        <div class="logo">
+          <img
+            src="https://bowandties.com/wp-content/uploads/2026/01/cropped-Group-9.png"
+          />
+        </div>
+
+        <div class="logo">
+          <img
+            src="https://play-lh.googleusercontent.com/TKCRV0iGhoKVNG45KFW0pXuxM0UU4ORX07WEIP9HxsjGVHyLUinhIar7Xf5PGLzPFw"
+          />
+        </div>
+
+        <div class="logo">
+          <img
+            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=scale-down,q=100/YNqMEWZ1PXT9OR5G/screenshot-2026-03-08-190138-UNaLnjqT4lsk7B2P.png"
+          />
+        </div>
+
+        <div class="logo">
+          <img
+            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/YNqMEWZ1PXT9OR5G/screenshot-2026-03-08-190211-Y1yDTw7IpsKNaCoj.png"
+          />
+        </div>
+
+        <!-- DUPLICATE SET -->
+
+        <div class="logo">
+          <img
+            src="https://globerealty.in/wp-content/uploads/2022/08/Globe-Realty-Logo.png"
+          />
+        </div>
+
+        <div class="logo">
+          <img src="https://www.cluvio.app/logo_horizontal.png" />
+        </div>
+
+        <div class="logo">
+          <img
+            src="https://bowandties.com/wp-content/uploads/2026/01/cropped-Group-9.png"
+          />
+        </div>
+
+        <div class="logo">
+          <img
+            src="https://play-lh.googleusercontent.com/TKCRV0iGhoKVNG45KFW0pXuxM0UU4ORX07WEIP9HxsjGVHyLUinhIar7Xf5PGLzPFw"
+          />
+        </div>
+
+        <div class="logo">
+          <img
+            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=scale-down,q=100/YNqMEWZ1PXT9OR5G/screenshot-2026-03-08-190138-UNaLnjqT4lsk7B2P.png"
+          />
+        </div>
+
+        <div class="logo">
+          <img
+            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/YNqMEWZ1PXT9OR5G/screenshot-2026-03-08-190211-Y1yDTw7IpsKNaCoj.png"
+          />
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
